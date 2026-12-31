@@ -15,6 +15,25 @@
     <link rel="stylesheet" href="hark-cards.css" />
     <link rel="stylesheet" href="hark-shop.css" />
     <style>
+      /* Book-cover palette: warm parchment page, sage cards (Dec 31, 2026) */
+      :root {
+        --fill-primary-on: light-dark(#f7f1e5, #1f2a27);
+        --fill-tertiary: light-dark(#e6ebdf, #2b3833);
+        --text-primary-on: light-dark(#f7f1e5, #1f2a27);
+        --fill-primary: light-dark(#2f4a45, #f7f1e5);
+        --fill-segment: light-dark(#476660, #e6ebdf);
+      }
+
+      body {
+        background: var(--fill-primary-on) url("bg-creatures.jpg") center top / 100% auto repeat-y fixed;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background-image: url("bg-creatures-dark.jpg"); }
+      }
+      @media (max-width: 700px) {
+        body { background-size: 180% auto; background-attachment: scroll; }
+      }
+      .page { background: transparent; }
       .x-app-icon {
         display: block;
         width: 56px;
