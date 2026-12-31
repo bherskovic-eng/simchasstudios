@@ -25,15 +25,22 @@
       }
 
       body {
-        background: var(--fill-primary-on) url("bg-creatures.jpg?v=2") center top / 100% auto repeat-y fixed;
+        background: var(--fill-primary-on) url("bg-creatures.jpg?v=3") center top / 100% auto repeat-y fixed;
       }
       @media (prefers-color-scheme: dark) {
-        body { background-image: url("bg-creatures-dark.jpg?v=2"); }
+        body { background-image: url("bg-creatures-dark.jpg?v=3"); }
       }
       @media (max-width: 700px) {
         body { background-size: 180% auto; background-attachment: scroll; }
       }
       .page { background: transparent; }
+      .stats, .section > .head, .section > .fineprint, .shelf__head, .section > .x-text { background: color-mix(in srgb, var(--fill-primary-on) 84%, transparent); border-radius: var(--r-m); padding: 14px 18px; backdrop-filter: blur(2px); }
+      .x-series { margin: 18px 0 8px; font: var(--type-heading); }
+      .x-readaloud { font-weight: 600; }
+      a.x-stat-link { text-decoration: none; color: inherit; }
+      a.x-stat-link:hover .stat__fig { text-decoration: underline; }
+      .x-readaloud { display: inline-flex; gap: 6px; align-items: center; font: var(--type-label); }
+      .x-soon { color: var(--text-secondary); font: var(--type-label); }
       .head__sub, .sub, footer { color: var(--text-primary); }
       .x-app-icon {
         display: block;
@@ -110,9 +117,9 @@
         </section>
 
         <section class="stats">
-          <div class="stat"><span class="stat__fig">30</span><span class="stat__label">Books</span></div>
-          <div class="stat"><span class="stat__fig">6</span><span class="stat__label">Series</span></div>
-          <div class="stat"><span class="stat__fig">4</span><span class="stat__label">Apps</span></div>
+          <a class="stat x-stat-link" href="#catalog"><span class="stat__fig">30</span><span class="stat__label">Books →</span></a>
+          <a class="stat x-stat-link" href="#catalog"><span class="stat__fig">6</span><span class="stat__label">Series →</span></a>
+          <a class="stat x-stat-link" href="#apps"><span class="stat__fig">4</span><span class="stat__label">Apps →</span></a>
         </section>
 
         <section class="section" id="about" data-nav="About">
@@ -149,6 +156,7 @@
                 <p class="photo-card__note">A gentle neighbor who tidies up and eats ticks.</p>
                 <a class="btn" href="https://payhip.com/b/EPbBm" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-opossum" target="_blank" rel="noopener">Buy on Kobo</a>
+                <a class="link x-readaloud" href="https://www.youtube.com/watch?v=e9j_acUsMg8" target="_blank" rel="noopener">▶ Watch the read-aloud</a>
               </div>
             </article>
             <article class="photo-card" id="aye-aye">
@@ -161,6 +169,7 @@
                 <p class="photo-card__note">A shy, gentle helper with a kind heart.</p>
                 <a class="btn" href="https://payhip.com/b/dfPl1" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-aye-aye" target="_blank" rel="noopener">Buy on Kobo</a>
+                <a class="link x-readaloud" href="https://www.youtube.com/watch?v=9QZ0dtOSFBI" target="_blank" rel="noopener">▶ Watch the read-aloud</a>
               </div>
             </article>
             <article class="photo-card" id="goblin-fish">
@@ -173,6 +182,7 @@
                 <p class="photo-card__note">A deep-sea story.</p>
                 <a class="btn" href="https://payhip.com/b/mNWkS" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://www.amazon.com/dp/B0HV187TF5" target="_blank" rel="noopener">Buy on Amazon</a>
+                <a class="link x-readaloud" href="https://www.youtube.com/watch?v=UOfR502bYi0" target="_blank" rel="noopener">▶ Watch the read-aloud</a>
               </div>
             </article>
             <article class="photo-card" id="vulture">
@@ -185,6 +195,7 @@
                 <p class="photo-card__note">One of nature's most important helpers.</p>
                 <a class="btn" href="https://payhip.com/b/NRBLX" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-vulture" target="_blank" rel="noopener">Buy on Kobo</a>
+                <a class="link x-readaloud" href="https://www.youtube.com/watch?v=aj_sYCsOH7A" target="_blank" rel="noopener">▶ Watch the read-aloud</a>
               </div>
             </article>
             <article class="photo-card" id="bat">
@@ -197,6 +208,7 @@
                 <p class="photo-card__note">Pollinating flowers and gobbling garden pests.</p>
                 <a class="btn" href="https://payhip.com/b/mclP4" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-bat" target="_blank" rel="noopener">Buy on Kobo</a>
+                <a class="link x-readaloud" href="https://www.youtube.com/watch?v=a_P8kakUKuI" target="_blank" rel="noopener">▶ Watch the read-along preview</a>
               </div>
             </article>
             <article class="photo-card" id="axel">
@@ -208,6 +220,7 @@
                 <p class="photo-card__meta">Picture book</p>
                 <p class="photo-card__note">A smiling pink axolotl beside a real one in Mexico.</p>
                 <a class="link" href="https://www.amazon.com/dp/B0HT3YS44X" target="_blank" rel="noopener">Buy on Amazon</a>
+                <span class="x-soon">▶ Read-aloud coming soon</span>
               </div>
             </article>
             <article class="photo-card" id="countries">
@@ -220,6 +233,7 @@
                 <p class="photo-card__note">An animal, bird and plant from every UN country.</p>
                 <a class="btn" href="https://payhip.com/b/vsqPS" target="_blank" rel="noopener">Buy the PDF, $4.99</a>
                 <a class="link" href="https://books.apple.com/us/book/193-countries-193-animals/id6845205717" target="_blank" rel="noopener">Buy on Apple Books</a>
+                <span class="x-soon">▶ Read-aloud coming soon</span>
               </div>
             </article>
             <article class="photo-card" id="alon">
@@ -231,6 +245,7 @@
                 <p class="photo-card__meta">The Alon Explorers · Book 1</p>
                 <p class="photo-card__note">Twins Asher and Aviva who ask "Why?" about everything.</p>
                 <a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-the-great-explorer-dream/id6846135195" target="_blank" rel="noopener">Buy on Apple Books</a>
+                <span class="x-soon">▶ Read-aloud coming soon</span>
               </div>
             </article>
           </div>
@@ -246,6 +261,54 @@
             <span class="chip">Coming next</span> New Misunderstood Creatures stories about the blobfish, leafcutter ant,
             tarantula, Venus flytrap and corpse flower.
           </p>
+        </section>
+
+        <section class="section" id="catalog" data-nav="All books">
+          <div class="head"><h2>Every book, with its read-aloud</h2><p class="head__sub">Tap a book to buy it, or watch it read aloud on YouTube.</p></div>
+          <h3 class="x-series">The Misunderstood Creatures</h3>
+          <div class="cards">
+            <div><figure class="x-cover"><img src="cover-meet-the-misunderstood-creatures.jpg" alt="Cover of Meet the Misunderstood Creatures: A Series Introduction" loading="lazy" /></figure><h3>Meet the Misunderstood Creatures: A Series Introduction</h3><p class="links"><a class="link" href="https://payhip.com/b/micHo" target="_blank" rel="noopener">Get the PDF free</a> <a class="link" href="https://books.apple.com/us/book/meet-the-misunderstood-creatures/id6854487016" target="_blank" rel="noopener">Apple Books (free)</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="opossum.jpg" alt="Cover of The Story of the Misunderstood Opossum" loading="lazy" /></figure><h3>The Story of the Misunderstood Opossum</h3><p class="links"><a class="link" href="https://payhip.com/b/EPbBm" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-opossum" target="_blank" rel="noopener">Kobo</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=e9j_acUsMg8" target="_blank" rel="noopener">▶ Watch the read-aloud</a></p></div>
+            <div><figure class="x-cover"><img src="aye-aye.jpg" alt="Cover of The Story of the Misunderstood Aye-Aye" loading="lazy" /></figure><h3>The Story of the Misunderstood Aye-Aye</h3><p class="links"><a class="link" href="https://payhip.com/b/dfPl1" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-aye-aye" target="_blank" rel="noopener">Kobo</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=9QZ0dtOSFBI" target="_blank" rel="noopener">▶ Watch the read-aloud</a></p></div>
+            <div><figure class="x-cover"><img src="goblin-fish.jpg" alt="Cover of The Story of the Misunderstood Goblin Fish" loading="lazy" /></figure><h3>The Story of the Misunderstood Goblin Fish</h3><p class="links"><a class="link" href="https://payhip.com/b/mNWkS" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://www.amazon.com/dp/B0HV187TF5" target="_blank" rel="noopener">Amazon</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=UOfR502bYi0" target="_blank" rel="noopener">▶ Watch the read-aloud</a></p></div>
+            <div><figure class="x-cover"><img src="vulture.jpg" alt="Cover of The Story of the Misunderstood Vulture" loading="lazy" /></figure><h3>The Story of the Misunderstood Vulture</h3><p class="links"><a class="link" href="https://payhip.com/b/NRBLX" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-vulture" target="_blank" rel="noopener">Kobo</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=aj_sYCsOH7A" target="_blank" rel="noopener">▶ Watch the read-aloud</a></p></div>
+            <div><figure class="x-cover"><img src="bat.jpg" alt="Cover of The Story of the Misunderstood Bat" loading="lazy" /></figure><h3>The Story of the Misunderstood Bat</h3><p class="links"><a class="link" href="https://payhip.com/b/mclP4" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://www.kobo.com/us/en/ebook/the-story-of-the-misunderstood-bat" target="_blank" rel="noopener">Kobo</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=a_P8kakUKuI" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="cover-misunderstood-hagfish.jpg" alt="Cover of The Story of the Misunderstood Hagfish" loading="lazy" /></figure><h3>The Story of the Misunderstood Hagfish</h3><p class="links"><a class="link" href="https://payhip.com/b/TOHEM" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=1cEHyLL_6BE" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="cover-misunderstood-naked-mole-rat.jpg" alt="Cover of The Story of the Misunderstood Naked Mole-Rat" loading="lazy" /></figure><h3>The Story of the Misunderstood Naked Mole-Rat</h3><p class="links"><a class="link" href="https://payhip.com/b/wXa2q" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=gJZCyyDI6rs" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="cover-misunderstood-star-nosed-mole.jpg" alt="Cover of The Story of the Misunderstood Star-Nosed Mole" loading="lazy" /></figure><h3>The Story of the Misunderstood Star-Nosed Mole</h3><p class="links"><a class="link" href="https://payhip.com/b/xMTXJ" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=kifhXOTePVw" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="cover-goblin-fish-meets-the-aye-aye.jpg" alt="Cover of The Goblin Fish Meets the Aye-Aye" loading="lazy" /></figure><h3>The Goblin Fish Meets the Aye-Aye</h3><p class="links"><a class="link" href="https://payhip.com/b/MeFOG" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=rSXSPZO4rsQ" target="_blank" rel="noopener">▶ Watch the read-aloud</a></p></div>
+            <div><figure class="x-cover"><img src="cover-the-misunderstood-creatures-75-animals.jpg" alt="Cover of The Misunderstood Creatures: 75 Amazing Animals" loading="lazy" /></figure><h3>The Misunderstood Creatures: 75 Amazing Animals</h3><p class="links"><a class="link" href="https://payhip.com/b/MsRGq" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=qjNTLcqBZn4" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+          </div>
+          <h3 class="x-series">The Alon Explorers</h3>
+          <div class="cards">
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-the-great-explorer-dream.jpg" alt="Cover of The Great Explorer Dream" loading="lazy" /></figure><h3>The Great Explorer Dream</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-the-great-explorer-dream/id6846135195" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-explore-america.jpg" alt="Cover of Explore America" loading="lazy" /></figure><h3>Explore America</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-explore-america/id6846136877" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-explore-new-york.jpg" alt="Cover of Explore New York" loading="lazy" /></figure><h3>Explore New York</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-explore-new-york/id6846138633" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-explore-new-jersey.jpg" alt="Cover of Explore New Jersey" loading="lazy" /></figure><h3>Explore New Jersey</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-explore-new-jersey/id6846140302" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-visit-community-helpers.jpg" alt="Cover of Visit Community Helpers" loading="lazy" /></figure><h3>Visit Community Helpers</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-visit-community-helpers/id6846210405" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-asher-aviva-alon-explore-israel.jpg" alt="Cover of Explore Israel" loading="lazy" /></figure><h3>Explore Israel</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/asher-aviva-alon-explore-israel/id6847749718" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+          </div>
+          <h3 class="x-series">Axel the Axolotl</h3>
+          <div class="cards">
+            <div><figure class="x-cover"><img src="meet-axel.jpg" alt="Cover of Meet Axel the Axolotl" loading="lazy" /></figure><h3>Meet Axel the Axolotl</h3><p class="links"><a class="link" href="https://www.amazon.com/dp/B0HT3YS44X" target="_blank" rel="noopener">Amazon</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-axels-holiday-cheer.jpg" alt="Cover of Axel&#x27;s Holiday Cheer" loading="lazy" /></figure><h3>Axel&#x27;s Holiday Cheer</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/axels-holiday-cheer/id6845832679" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+          </div>
+          <h3 class="x-series">Around the World</h3>
+          <div class="cards">
+            <div><figure class="x-cover"><img src="193-countries.jpg" alt="Cover of 193 Countries, 193 Animals!" loading="lazy" /></figure><h3>193 Countries, 193 Animals!</h3><p class="links"><a class="link" href="https://payhip.com/b/vsqPS" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://books.apple.com/us/book/193-countries-193-animals/id6845205717" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="cover-only-here.jpg" alt="Cover of Only Here!" loading="lazy" /></figure><h3>Only Here!</h3><p class="links"><a class="link" href="https://payhip.com/b/MyQJA" target="_blank" rel="noopener">Buy the PDF</a> <a class="link" href="https://books.apple.com/us/book/only-here/id6845204094" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="cover-50-states.jpg" alt="Cover of 50 States: 50 Animals, 50 Birds, 50 Flowers!" loading="lazy" /></figure><h3>50 States: 50 Animals, 50 Birds, 50 Flowers!</h3><p class="links"><a class="link" href="https://payhip.com/b/SBKDe" target="_blank" rel="noopener">Buy the PDF</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-7-continents.jpg" alt="Cover of 7 Continents" loading="lazy" /></figure><h3>7 Continents</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/7-continents/id6845783291" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-extinct-animals-of-the-world.jpg" alt="Cover of Extinct Animals of the World" loading="lazy" /></figure><h3>Extinct Animals of the World</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/extinct-animals-of-the-world/id6845783144" target="_blank" rel="noopener">Apple Books</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=JZK-qFxBEh4" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="apple-fish-of-the-un.jpg" alt="Cover of Fish of the UN" loading="lazy" /></figure><h3>Fish of the UN</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/fish-of-the-un/id6845781123" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-fish-of-the-world.jpg" alt="Cover of Fish of the World" loading="lazy" /></figure><h3>Fish of the World</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/fish-of-the-world/id6845780393" target="_blank" rel="noopener">Apple Books</a></p><p><span class="x-soon">▶ Read-aloud coming soon</span></p></div>
+            <div><figure class="x-cover"><img src="apple-fish-we-eat.jpg" alt="Cover of Fish We Eat" loading="lazy" /></figure><h3>Fish We Eat</h3><p class="links"><a class="link" href="https://books.apple.com/us/book/fish-we-eat/id6845779852" target="_blank" rel="noopener">Apple Books</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=0p4bCd6lrPg" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+          </div>
+          <h3 class="x-series">Little Ones</h3>
+          <div class="cards">
+            <div><figure class="x-cover"><img src="cover-charlie-first-day-of-school.jpg" alt="Cover of Charlie and the First Day of School" loading="lazy" /></figure><h3>Charlie and the First Day of School</h3><p class="links"><a class="link" href="https://payhip.com/b/o632B" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=RjrUxFbBUqU" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+            <div><figure class="x-cover"><img src="cover-hello-little-creatures.jpg" alt="Cover of Hello, Little Creatures!" loading="lazy" /></figure><h3>Hello, Little Creatures!</h3><p class="links"><a class="link" href="https://payhip.com/b/oWEp3" target="_blank" rel="noopener">Buy the PDF</a></p><p><a class="link x-readaloud" href="https://www.youtube.com/watch?v=nbP8f5rX7kY" target="_blank" rel="noopener">▶ Watch the read-along preview</a></p></div>
+          </div>
         </section>
 
         <section class="section" id="buy-direct" data-nav="Buy PDFs">
