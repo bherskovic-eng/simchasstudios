@@ -23,6 +23,45 @@
         border: 1px solid var(--stroke-secondary);
         margin-bottom: 12px;
       }
+      .x-cover {
+        display: grid;
+        place-items: center;
+        aspect-ratio: 1;
+        margin: 0 0 16px;
+        padding: 12px;
+        border-radius: var(--r-s);
+        background: var(--fill-primary-on);
+        border: 1px solid var(--stroke-secondary);
+        overflow: hidden;
+      }
+      .x-cover img { width: 100%; height: 100%; object-fit: contain; }
+      .x-cover--text { padding: 24px; text-align: center; font: var(--type-heading); color: var(--text-secondary); text-wrap: balance; }
+      .x-form {
+        display: grid;
+        gap: 16px;
+        max-width: 560px;
+        padding: 22px 24px;
+        border-radius: var(--r-m);
+        background: var(--fill-tertiary);
+      }
+      .x-field { display: grid; gap: 6px; font: var(--type-label); color: var(--text-primary); }
+      .x-field small { font: var(--type-caption); color: var(--text-secondary); }
+      .x-field input,
+      .x-field select,
+      .x-field textarea {
+        width: 100%;
+        min-height: var(--tap);
+        padding: 10px 12px;
+        border-radius: var(--r-s);
+        border: 1px solid var(--stroke-primary);
+        background: var(--fill-primary-on);
+        color: var(--text-primary);
+        font: var(--type-body);
+      }
+      .x-field textarea { min-height: 120px; resize: vertical; }
+      .x-form button.btn { justify-self: start; min-height: var(--tap); cursor: pointer; }
+      .x-thanks { display: none; margin-bottom: 16px; }
+      .x-thanks:target { display: block; }
     </style>
   </head>
   <body>
@@ -33,10 +72,9 @@
           <img class="hero__img" src="hero_collage.jpg" alt="A collage of Simcha Herskovic's book covers" />
           <div class="hero__copy">
             <p class="hero__eyebrow">Misunderstood Creatures Press · Simchas Studios</p>
-            <h1>Simcha Herskovic</h1>
+            <h1>Stories that help kids see the world kindly</h1>
             <p class="hero__sub">
-              Simcha Herskovic is a Brooklyn teacher and dad who writes bright, fact-packed children's books about the
-              animals nobody gives a fair chance, and builds free, ad-free apps for families.
+              Picture books, read-alouds and kid-friendly apps by teacher and author Simcha Herskovic.
             </p>
             <p class="hero__meta">For parents, teachers and kids</p>
           </div>
@@ -197,51 +235,61 @@
           </div>
           <div class="cards">
             <div>
+              <div class="x-cover x-cover--text" aria-hidden="true">Meet the Misunderstood Creatures</div>
               <h3>Meet the Misunderstood Creatures: A Series Introduction</h3>
               <p><span class="pill">Free</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/micHo" target="_blank" rel="noopener">Get it free</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-the-misunderstood-creatures-75-animals.jpg" alt="Cover of The Misunderstood Creatures: 75 Amazing Animals Everyone Gets Wrong" loading="lazy" /></figure>
               <h3>The Misunderstood Creatures: 75 Amazing Animals Everyone Gets Wrong</h3>
               <p><span class="pill">$7.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/MsRGq" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-misunderstood-star-nosed-mole.jpg" alt="Cover of The Story of the Misunderstood Star-Nosed Mole" loading="lazy" /></figure>
               <h3>The Story of the Misunderstood Star-Nosed Mole</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/xMTXJ" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-misunderstood-naked-mole-rat.jpg" alt="Cover of The Story of the Misunderstood Naked Mole-Rat" loading="lazy" /></figure>
               <h3>The Story of the Misunderstood Naked Mole-Rat</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/wXa2q" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-misunderstood-hagfish.jpg" alt="Cover of The Story of the Misunderstood Hagfish" loading="lazy" /></figure>
               <h3>The Story of the Misunderstood Hagfish</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/TOHEM" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-goblin-fish-meets-the-aye-aye.jpg" alt="Cover of The Goblin Fish Meets the Aye-Aye" loading="lazy" /></figure>
               <h3>The Goblin Fish Meets the Aye-Aye: A Friendship Story</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/MeFOG" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-only-here.jpg" alt="Cover of Only Here! Animals That Live in Just One Country" loading="lazy" /></figure>
               <h3>Only Here! Animals That Live in Just One Country</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/MyQJA" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <div class="x-cover x-cover--text" aria-hidden="true">50 States</div>
               <h3>50 States: 50 Animals, 50 Birds, 50 Flowers!</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/SBKDe" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-charlie-first-day-of-school.jpg" alt="Cover of Charlie and the First Day of School" loading="lazy" /></figure>
               <h3>Charlie and the First Day of School</h3>
               <p>Brave Little Steps #1 <span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/o632B" target="_blank" rel="noopener">Buy</a></div>
             </div>
             <div>
+              <figure class="x-cover"><img src="cover-hello-little-creatures.jpg" alt="Cover of Hello, Little Creatures! A High-Contrast Baby Book" loading="lazy" /></figure>
               <h3>Hello, Little Creatures! A High-Contrast Baby Book</h3>
               <p><span class="pill">$4.99</span></p>
               <div class="links"><a class="btn" href="https://payhip.com/b/oWEp3" target="_blank" rel="noopener">Buy</a></div>
@@ -288,6 +336,40 @@
               <div class="links"><a class="btn" href="mailto:simchas.studios.help@gmail.com?subject=Tester%20request">Join the testers</a></div>
             </div>
           </div>
+        </section>
+
+        <section class="section" id="ideas" data-nav="Ideas">
+          <div class="head">
+            <h2>Have an idea for a book or an app?</h2>
+            <p class="head__sub">Tell us below, and your dream could become a reality.</p>
+          </div>
+          <aside class="callout x-thanks" id="ideas-thanks" aria-label="Idea sent">
+            <p class="callout__lead"><strong>Thanks! We got your idea.</strong></p>
+          </aside>
+          <form class="x-form" action="https://formsubmit.co/simchas.studios.help@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New idea from simchasstudios.com" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://simchasstudios.com/#ideas-thanks" />
+            <label class="x-field">Name <small>Optional</small>
+              <input type="text" name="name" autocomplete="name" />
+            </label>
+            <label class="x-field">Email <small>Optional, so we can reply</small>
+              <input type="email" name="email" autocomplete="email" />
+            </label>
+            <label class="x-field">Book or app?
+              <select name="type">
+                <option>Book</option>
+                <option>App</option>
+                <option selected>Not sure</option>
+              </select>
+            </label>
+            <label class="x-field">Your idea
+              <textarea name="idea" rows="5" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send my idea</button>
+            <p class="fineprint">Ideas go privately to Simchas Studios. Kids, ask a grown-up before sharing your email.</p>
+          </form>
         </section>
 
         <section class="section" id="contact" data-nav="Contact">
